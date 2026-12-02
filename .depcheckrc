@@ -1,0 +1,5 @@
+{
+  "ignores": ["eslint", "prettier", "@types/*"],
+  "skip-missing": true,
+  "ignore-patterns": ["dist", "coverage"]
+}

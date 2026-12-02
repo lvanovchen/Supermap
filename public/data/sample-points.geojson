@@ -1,0 +1,94 @@
+{
+  "type": "FeatureCollection",
+  "name": "sample-points",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "sample-1",
+      "geometry": { "type": "Point", "coordinates": [116.397128, 39.908722, 43] },
+      "properties": {
+        "name": "天安门广场",
+        "type": "地标",
+        "address": "北京市东城区东长安街",
+        "value": 98
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sample-2",
+      "geometry": { "type": "Point", "coordinates": [116.397026, 39.918058, 45] },
+      "properties": {
+        "name": "故宫博物院",
+        "type": "文保单位",
+        "address": "北京市东城区景山前街4号",
+        "value": 96
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sample-3",
+      "geometry": { "type": "Point", "coordinates": [116.273113, 39.999977, 52] },
+      "properties": {
+        "name": "颐和园",
+        "type": "景区",
+        "address": "北京市海淀区新建宫门路19号",
+        "value": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sample-4",
+      "geometry": { "type": "Point", "coordinates": [116.396474, 39.992878, 47] },
+      "properties": {
+        "name": "国家体育场",
+        "type": "体育场馆",
+        "address": "北京市朝阳区国家体育场南路1号",
+        "value": 90
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sample-5",
+      "geometry": { "type": "Point", "coordinates": [116.390272, 39.993015, 46] },
+      "properties": {
+        "name": "国家游泳中心",
+        "type": "体育场馆",
+        "address": "北京市朝阳区天辰东路11号",
+        "value": 88
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sample-6",
+      "geometry": { "type": "Point", "coordinates": [116.461236, 39.909137, 38] },
+      "properties": {
+        "name": "国贸中心",
+        "type": "商务办公",
+        "address": "北京市朝阳区建国门外大街1号",
+        "value": 85
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sample-7",
+      "geometry": { "type": "Point", "coordinates": [116.316667, 39.983333, 55] },
+      "properties": {
+        "name": "中关村",
+        "type": "科技园区",
+        "address": "北京市海淀区中关村大街",
+        "value": 87
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sample-8",
+      "geometry": { "type": "Point", "coordinates": [116.470214, 39.996174, 41] },
+      "properties": {
+        "name": "望京",
+        "type": "商圈",
+        "address": "北京市朝阳区望京街道",
+        "value": 82
+      }
+    }
+  ]
+}
