@@ -1,17 +1,21 @@
-# SuperMap ClientX äºŒä¸‰ç»?Vue3 Demo
+# SuperMap ClientX ¤G¤T? Vue3 Demo
 
-åŸºäº Vue 3 + Vite + TypeScript çš?SuperMap ClientX æ¼”ç¤ºå·¥ç¨‹ã€‚ClientX é€šè¿‡ npm åŒ?`@supermapgis/clientx` å¼•å…¥ï¼Œé…å¥—å®˜æ–?Vite æ’ä»¶å¤„ç† WASMã€Workerã€Widgets CSS ç­‰è¿è¡Œæ—¶é™æ€èµ„æºã€?
-ä½¿ç”¨å•ä¸ª ClientX Viewer åœ¨ä¸‰ç»´ã€äºŒç»´ã€å¹³é¢ä¸‰ç§åœºæ™¯æ¨¡å¼é—´åˆ‡æ¢ï¼ŒåŒ…å«åº•å›¾ã€æœåŠ¡åŠ è½½ã€ç‚¹çº¿é¢ç»˜åˆ¶ã€æŸ¥è¯¢ã€æµ‹é‡ä¸å¸¸ç”¨åˆ†æã€?
-## 1. å®‰è£…
+°ò¤_ Vue 3 + Vite + TypeScript ªº SuperMap ClientX ºt¥Ü¤uµ{¡CClientX ³q? npm ¥] `@supermapgis/clientx` ¤Ş¤J¡A°t®M©x¤è Vite ´¡¥ó‰]²z WASM¡BWorker¡BWidgets CSS µ¥`¦æ????·½¡C
 
-è¦æ±‚ Node.js 20+ï¼ˆå®˜æ–?Vite æ’ä»¶è¦æ±‚ï¼‰ã€?
+¨Ï¥Î?ŸÄ ClientX Viewer ¦b¤T?¡B¤G?¡B¥­­±¤TÏú?´º¼Ò¦¡šV¤Á?¡A¥]§t©³?¡BªA‰U¥[?¡B˜ò?­±?¨î¡B¬d‰{¡B?¶qÉO±`¥Î¤ÀªR¡C
+
+## 1. ¦wÆ
+
+­n¨D Node.js 20+¡]©x¤è Vite ´¡¥ó­n¨D¡^¡C
+
 ```bash
 npm install
 npm run dev
 ```
 
-é»˜è®¤å¼€å‘åœ°å€ï¼š`http://localhost:5173/`ã€?
-æ„å»ºä¸ç±»å‹æ£€æŸ¥ï¼š
+Àq??‰Y¦a§}¡G`http://localhost:5173/`¡C
+
+ÌÛ«ØÉO™W«¬?¬d¡G
 
 ```bash
 npm run typecheck
@@ -19,9 +23,10 @@ npm run build
 npm run preview
 ```
 
-## 2. ClientX npm æ¥å…¥
+## 2. ClientX npm ±µ¤J
 
-ä¾èµ–ï¼?
+¨Ì?¡G
+
 ```json
 {
   "dependencies": {
@@ -37,7 +42,8 @@ npm run preview
 }
 ```
 
-`vite.config.ts`ï¼?
+`vite.config.ts`¡G
+
 ```ts
 import SuperMapLoadSDKVitePlugin from '@supermapgis/vite-plugin-loadsdk'
 
@@ -47,63 +53,90 @@ export default defineConfig({
 })
 ```
 
-ä¸šåŠ¡ä»£ç ï¼?
+²‰U¥N?¡G
+
 ```ts
 import * as ClientX from '@supermapgis/clientx'
 
 const viewer = new ClientX.Viewer('Container', {})
 ```
 
-æœ¬å·¥ç¨‹ç»Ÿä¸€åœ?`src/clientx/runtime.ts` åšé™æ€å¯¼å…¥ï¼Œå…¶ä»–æ¨¡å—é€šè¿‡ `getClientX()` è®¿é—®ï¼Œä¾¿äºç»Ÿä¸€æ›¿æ¢å‘½åç©ºé—´ã€?
-æ’ä»¶ä¼šè‡ªåŠ¨å®Œæˆï¼š
+¥»¤uµ{‰s¤@¦b `src/clientx/runtime.ts` °µ???¤J¡A¨ä¥L¼ÒšÂ³q? `getClientX()` ??¡A«K¤_‰s¤@´À?©R¦WªÅšV¡C
 
-- æ³¨å…¥ `window.SUPERMAP3D_BASE_URL`
-- æ³¨å…¥ Widgets CSS
-- å¼€å?é¢„è§ˆæœåŠ¡å™¨ä»£ç?`/ClientX/` é™æ€èµ„æº?- æ„å»ºåå¤åˆ?`Assets / Workers / ThirdParty / Widgets / language` ç­‰è¿è¡Œæ—¶èµ„æºåˆ?`dist/ClientX/`
+´¡¥ó‰N¦Û‰V§¹¦¨¡G
 
-> é¦–æ¬¡å®‰è£…åŒ…ä½“ç§¯è¾ƒå¤§ï¼ˆçº?75 MB è§£å‹åï¼‰ï¼Œæ„å»ºäº§ç‰©ä¹Ÿä¼šåŒ…å?SDK é™æ€èµ„æºã€‚éƒ¨ç½²æ—¶ä¸è¦åªæ‹·è´?`dist/assets`ï¼Œéœ€è¦ä¿ç•?`dist/ClientX/`ã€?
-## 3. åŠŸèƒ½
+- ª`¤J `window.SUPERMAP3D_BASE_URL`
+- ª`¤J Widgets CSS
+- ?‰Y??ªA‰U¾¹¥N²z `/ClientX/` ???·½
+- ÌÛ«Ø¦ZÎ`¨î `Assets / Workers / ThirdParty / Widgets / language` µ¥`¦æ??·½¨ì `dist/ClientX/`
 
-### äºŒä¸‰ç»?
-- `ä¸‰ç»´`ï¼š`SceneMode.SCENE3D`
-- `äºŒç»´`ï¼š`SceneMode.SCENE2D`
-- `å¹³é¢`ï¼š`SceneMode.COLUMBUS_VIEW`
-- äºŒç»´/å¹³é¢æ¨¡å¼ä¸‹è‡ªåŠ¨éšè—?S3M ä¸‰ç»´å›¾å±‚ï¼Œåˆ‡å›ä¸‰ç»´æ¢å¤ã€?
-### åº•å›¾ä¸æœåŠ?
-- é»˜è®¤åº•å›¾ç”?`VITE_BASEMAP_SERVICE` æŒ‡å®šï¼Œæ•°æ®æœåŠ¡ï¼ˆè¦ç´ å åŠ ï¼‰ç”± `VITE_DATA_SERVICE` æŒ‡å®š
-- åœ°å›¾æœåŠ¡ä¹Ÿå¯æ‰‹åŠ¨å åŠ ä¸ºå›¾å±?- MVT çŸ¢é‡ç“¦ç‰‡æœåŠ¡
-- S3M ä¸‰ç»´åœºæ™¯æœåŠ¡ï¼ˆ`scene.open`ï¼?- å›¾å±‚æ˜¾éšã€å®šä½ã€ç§»é™¤ï¼ˆå¯ç§»é™¤ç±»å‹ï¼‰
+> ­º¦¸¦wÆ¥]Ê^??¤j¡]? 75 MB ¸Ñ?¦Z¡^¡AÌÛ«Ø?ª«¤]‰N¥]§t SDK ???·½¡C³¡¸p?¤£­n¥u«ş‹è `dist/assets`¡A»İ­n«O¯d `dist/ClientX/`¡C
 
-é»˜è®¤æœåŠ¡åœ°å€ï¼?
-| é…ç½® | é»˜è®¤å€?|
+## 3. ¥\¯à
+
+### ¤G¤T?
+
+- `¤T?`¡G`SceneMode.SCENE3D`
+- `¤G?`¡G`SceneMode.SCENE2D`
+- `¥­­±`¡G`SceneMode.COLUMBUS_VIEW`
+- ¤G?/¥­­±¼Ò¦¡¤U¦Û‰V?ÂÃ S3M ¤T???¡A¤Á¦^¤T?«ìÎ`¡C
+
+### ©³?ÉOªA‰U
+
+- Àq?©³?¥Ñ `VITE_BASEMAP_SERVICE` «ü©w¡A?ÕuªA‰U¡]­n¯Àúê¥[¡^¥Ñ `VITE_DATA_SERVICE` «ü©w
+- ¦a?ªA‰U¤]¥i¤â‰Vúê¥[???
+- MVT ¥Ú¶q¥Ë¤ùªA‰U
+- S3M ¤T??´ºªA‰U¡]`scene.open`¡^
+- ????¡B©w¦ì¡B²¾°£¡]¥i²¾°£™W«¬¡^
+
+Àq?ªA‰U¦a§}¡G
+
+| °t¸m | Àq?­È |
 |---|---|
 | iServer | `https://iserver.supermap.io` |
-| é»˜è®¤åº•å›¾ | `https://iserver.supermap.io/iserver/services/map-china/rest/maps/China_4326` |
-| åœ°å›¾æœåŠ¡ | `http://10.32.20.103:8090/iserver/services/map-SuperMap/rest/maps/Linfen_CGCS2000` |
-| æ•°æ®æœåŠ¡ | ç©?|
-| ä¸‰ç»´åœºæ™¯ | `https://www.supermapol.com/realspace/services/3D-bjBaiMo-2/rest/realspace` |
-| MVT | ç©?|
-| åœ°å½¢ | ç©?|
+| Àq?©³? | `https://iserver.supermap.io/iserver/services/map-china/rest/maps/China_4326` |
+| ¦a?ªA‰U | `http://10.32.20.103:8090/iserver/services/map-SuperMap/rest/maps/Linfen_CGCS2000` |
+| ?ÕuªA‰U | ÆÓ |
+| ¤T??´º | `https://www.supermapol.com/realspace/services/3D-bjBaiMo-2/rest/realspace` |
+| MVT | ÆÓ |
+| ¦a§Î | ÆÓ |
 
-å…¬å…±ç¤ºä¾‹æœåŠ¡å¯èƒ½è¾ƒæ…¢æˆ–å— CORS å½±å“ï¼ŒåŠ è½½å¤±è´¥ä¼šåœ¨å³ä¸‹è§’æç¤ºï¼Œä¸å½±å“ç»˜åˆ¶ã€æµ‹é‡å’Œæœ¬åœ°æŸ¥è¯¢ã€?
-> `iserver.supermap.io` çš„å…¬ç½‘ç¤ºä¾‹æœåŠ¡åœ¨éƒ¨åˆ†ç½‘ç»œç¯å¢ƒä¸‹ä¼šæ‹’ç»æµè§ˆå™¨è·¨åŸŸè¯·æ±‚ï¼ˆCORS/502ï¼‰ã€‚ç”Ÿäº§æˆ–å†…ç½‘æ¼”ç¤ºå»ºè®®æŠŠè®¾ç½®é¢æ¿ä¸­çš„é»˜è®¤åº•å›¾æ›¿æ¢ä¸ºå·²å¼€å?CORS çš?iServer åœ°å€ï¼Œä¾‹å¦?`http://localhost:8090/iserver/services/...`ã€?
-### ç»˜åˆ¶
+¤½¦@¥Ü¨ÒªA‰U¥i¯à?ºC©Î¨ü CORS ¼v’à¡A¥[?¥¢?‰N¦b¥k¤U¨¤´£¥Ü¡A¤£¼v’à?¨î¡B?¶q©M¥»¦a¬d‰{¡C
 
-- ç‚¹ï¼šç‚¹å‡»åœ°å›¾æ·»åŠ ï¼Œå¯è¿ç»­æ·»åŠ ã€?- çº?é¢ï¼šå·¦é”®æ·»åŠ èŠ‚ç‚¹ï¼?*å³é”®ç»“æŸ**ï¼Œ`Esc` å–æ¶ˆå½“å‰å›¾å½¢ã€?- ç»˜åˆ¶ç»“æœå¯åˆ é™¤ã€æ¸…ç©ºã€å¯¼å‡?GeoJSONã€?
-### æŸ¥è¯¢
+> `iserver.supermap.io` ªº¤½ÊI¥Ü¨ÒªA‰U¦b³¡¤ÀÊI??¹Ò¤U‰N©Ú???¾¹¸ó°ì?¨D¡]CORS/502¡^¡C¥Í?©Î?ÊIºt¥Ü«Ø?§â‰z¸m­±ªO¤¤ªºÀq?©³?´À??¤w?ûD CORS ªº iServer ¦a§}¡A¨Ò¦p `http://localhost:8090/iserver/services/...`¡C
 
-- ç‚¹å‡»æŸ¥è¯¢ç»Ÿä¸€æ”¯æŒï¼šEntityã€S3M å¯¹è±¡å±æ€§ã€?D Tiles è¦ç´ ã€MVT æ¸²æŸ“è¦ç´ ã€?- æŸ¥è¯¢ç»“æœå±•ç¤ºå±æ€§è¡¨ï¼Œå¹¶é«˜äº®é€‰ä¸­å¯¹è±¡ã€?
-### æµ‹é‡
+### ?¨î
 
-- è·ç¦»ï¼šæŒ‰æµ‹åœ°çº¿é€æ®µç´¯åŠ ã€?- é¢ç§¯ï¼šæŒ‰ç»çº¬åº¦çƒé¢è®¡ç®—ã€?- å·¦é”®åŠ ç‚¹ï¼Œå³é”®ç»“æŸï¼Œ`Esc` å–æ¶ˆã€?
-### åˆ†æ
+- ˜ò¡G˜ò?¦a?²K¥[¡A¥i??²K¥[
+- ?/­±¡G¥ª?²K¥[?˜ò¡A**¥k??§ô**¡A`Esc` ¨ú®ø?«e?§Î
+- ?¨î?ªG¥i ç°£¡B²MªÅ¡B?¥X GeoJSON¡C
 
-- ç¼“å†²åŒºï¼šç‚¹å‡»é€‰ç‚¹æˆ–ä½¿ç”¨æœ€åä¸€ä¸ªç»˜åˆ¶è¦ç´ ï¼ŒåŠå¾„å¯è°ƒã€?- å¯è§†åŸŸï¼šä»…ä¸‰ç»´ï¼Œä¾èµ– `ClientX.ViewShed3D`ã€?- æ—¥ç…§ï¼šä»…ä¸‰ç»´ï¼Œä¾èµ?`scene.sunlightAnalysis`ã€?- å¡åº¦å¡å‘ï¼šä»…ä¸‰ç»´ï¼Œéœ€è¦åœ°å½¢æœåŠ¡ã€?
-## 4. é…ç½®
+### ¬d‰{
 
-ä¼˜å…ˆçº§ï¼š`localStorage` > `.env` > é»˜è®¤å€¼ã€?
-è®¾ç½®é¢æ¿ä¿å­˜çš„é…ç½®å†™å…?`localStorage`ï¼Œé”®åï¼š`supermap-clientx-demo-config`ã€?
-ä¹Ÿå¯ä»¥å¤åˆ?`.env.example` ä¸?`.env`ï¼?
+- ˜ò?¬d‰{‰s¤@¤ä«ù¡GEntity¡BS3M ?¶H˜í©Ê¡B3D Tiles ­n¯À¡BMVT ´è¬V­n¯À
+- ¬d‰{?ªG®i¥Ü˜í©Êªí¡A¦}°ª«G?¤¤?¶H¡C
+
+### ?¶q
+
+- ¶ZÖÃ¡G«ö?¦a?³v¬q²Ö¥[
+- ­±?¡G«ö‰r‰o«×²y­±?ºâ
+- ¥ª?¥[˜ò¡A¥k??§ô¡A`Esc` ¨ú®ø¡C
+
+### ¤ÀªR
+
+- ?ú}?¡G˜ò??˜ò©Î¨Ï¥Î³Ì¦Z¤@ŸÄ?¨î­n¯À¡A¥b?¥i?
+- ¥i‰y°ì¡G?¤T?¡A¨Ì? `ClientX.ViewShed3D`
+- ¤é·Ó¡G?¤T?¡A¨Ì? `scene.sunlightAnalysis`
+- ©Y«×©Y¦V¡G?¤T?¡A»İ­n¦a§ÎªA‰U¡C
+
+## 4. °t¸m
+
+É¬¥ı?¡G`localStorage` > `.env` > Àq?­È¡C
+
+‰z¸m­±ªO«O¦sªº°t¸m?¤J `localStorage`¡A?¦W¡G`supermap-clientx-demo-config`¡C
+
+¤]¥i¥HÎ`¨î `.env.example` ? `.env`¡C
+
 ```text
 VITE_ISERVER_BASE=https://iserver.supermap.io
 VITE_BASEMAP_SERVICE=https://iserver.supermap.io/iserver/services/map-china/rest/maps/China_4326
@@ -114,37 +147,54 @@ VITE_SCENE_SERVICE=https://www.supermapol.com/realspace/services/3D-bjBaiMo-2/re
 VITE_TERRAIN_SERVICE=
 ```
 
-è¯´æ˜ï¼?
-- åœ°å›¾/åœºæ™¯åœ°å€ä¿å­˜åï¼Œåœ¨ä¸‹ä¸€æ¬¡åŠ è½½å¯¹åº”æœåŠ¡æ—¶ç”Ÿæ•ˆã€?- åœ°å½¢æœåŠ¡åœ?Viewer åˆå§‹åŒ–æ—¶åˆ›å»ºï¼Œä¿®æ”¹åéœ€è¦åˆ·æ–°é¡µé¢ã€?- åœ°å½¢é»˜è®¤æŒ?iServer TIN åœ°å½¢å¤„ç†ï¼ˆ`isSct: true`ï¼‰ã€‚å¦‚ä½¿ç”¨ STK åœ°å½¢ï¼Œè¯·åœ?`src/clientx/viewerStore.ts` ä¸­è°ƒæ•´ã€?
-## 5. ç›®å½•
+?©ú¡G
+
+- ¦a?/?´º¦a§}«O¦s¦Z¡A¦b¤U¤@¦¸¥[???ªA‰U?¥Í®Ä
+- ¦a§ÎªA‰U¦b Viewer ªì©l¤Æ??«Ø¡A­×§ï¦Z»İ­n¨ê·s‹ï­±
+- ¦a§ÎÀq?? iServer TIN ¦a§Î‰]²z¡]`isSct: true`¡^¡C¦p¨Ï¥Î STK ¦a§Î¡A?¦b `src/clientx/viewerStore.ts` ¤¤?¾ã¡C
+
+## 5. ¥Ø?
 
 ```text
 src/
-â”œâ”€ clientx/           ClientX æ¥å…¥ã€Viewerã€åæ ‡ã€æ‹¾å–ã€äº¤äº’å·¥å…?â”œâ”€ composables/       å›¾å±‚ã€ç»˜åˆ¶ã€æŸ¥è¯¢ã€æµ‹é‡ã€åˆ†æã€Toast
-â”œâ”€ components/        Viewerã€é¢æ¿ã€çŠ¶æ€æ ã€ç»“æœè¡¨
-â”œâ”€ config/            æœåŠ¡é…ç½®
-â”œâ”€ types/             ClientX å…¨å±€å£°æ˜
-â””â”€ utils/             turf/æ ¼å¼åŒ?ä¸‹è½½å·¥å…·
+¢u¢w clientx/           ClientX ±µ¤J¡BViewer¡B§¤?¡B¬B¨ú¡B¥æ¤¬¤u¨ã
+¢u¢w composables/       ??¡B?¨î¡B¬d‰{¡B?¶q¡B¤ÀªR¡BToast
+¢u¢w components/        Viewer¡B­±ªO¡B???¡B?ªGªí
+¢u¢w config/            ªA‰U°t¸m
+¢u¢w types/             ClientX ¥ş§½‰\©ú
+¢|¢w utils/             turf/®æ¦¡¤Æ/¤U?¤u¨ã
 public/
-â””â”€ data/              ç¤ºä¾‹ GeoJSON
+¢|¢w data/              ¥Ü¨Ò GeoJSON
 ```
 
-## 6. æ“ä½œæç¤º
+## 6. ¾Ş§@´£¥Ü
 
-- ç»˜åˆ¶/æµ‹é‡å®Œæˆç”?**å³é”®**ï¼Œä¸è¦åŒå‡»ï¼ˆé¿å…ä¸?Viewer é»˜è®¤åŒå‡»ç¼©æ”¾å†²çªï¼‰ã€?- `Esc`ï¼šå½“å‰å›¾å½¢æœªå®Œæˆæ—¶å–æ¶ˆå›¾å½¢ï¼›æ— æœªå®Œæˆå›¾å½¢æ—¶é€€å‡ºå·¥å…·ã€?- å·¥å…·äº’æ–¥ï¼šå¯åŠ¨æ–°å·¥å…·ä¼šè‡ªåŠ¨åœæ­¢ä¸Šä¸€ä¸ªå·¥å…·ã€?- äºŒç»´æ¨¡å¼ä¸?S3M å›¾å±‚ä¸å¯è§ï¼Œä¸‰ç»´åˆ†ææŒ‰é’®ç¦ç”¨ã€?
-## 7. å·²çŸ¥é™åˆ¶
+- ?¨î/?¶q§¹¦¨¦Z **¥k?**¡A¤£­nÈ?¡]Á×§KÉO Viewer Àq?È??©ñú}¬ğ¡^
+- `Esc`¡G?«e?§Î¥¼§¹¦¨?¨ú®ø?§Î¡FÆÓ¥¼§¹¦¨?§Î?°h¥X¤u¨ã
+- ¤u¨ã¤¬¥¸¡GûD‰V·s¤u¨ã‰N¦Û‰V°±¤î¤W¤@ŸÄ¤u¨ã
+- ¤G?¼Ò¦¡¤U S3M ??¤£¥i‹å¡A¤T?¤ÀªR«ö?¸T¥Î¡C
 
-- ClientX npm åŒ…ç‰ˆæœ¬ä»¥ `^1.0.4` ä¸ºåŸºçº¿ï¼›`ViewShed3D`ã€`sunlightAnalysis`ã€`SlopeSetting` å‡åšèƒ½åŠ›æ£€æµ‹ï¼Œç‰ˆæœ¬å·®å¼‚åªå½±å“å¯¹åº”åˆ†æã€?- MVT å›¾å±‚åªæ”¯æŒæ˜¾éšï¼Œä¸åšç§»é™¤ï¼ˆClientX æœªæä¾›æ˜ç¡®ç§»é™?APIï¼‰ã€?- ç¼“å†²åŒºä½¿ç”?`@turf/turf` åœ¨å®¢æˆ·ç«¯è®¡ç®—ï¼Œé€‚åˆæ¼”ç¤ºï¼›ç”Ÿäº§ç¯å¢ƒéœ€æŒ‰é¡¹ç›®åæ ‡ç³»ä¸ç²¾åº¦è¦æ±‚è°ƒæ•´ã€?- æŸ¥è¯¢æœªæ¥ iServer æ•°æ®æœåŠ¡ï¼Œä½¿ç”¨ç‚¹å‡»æ‹¾å?+ æœ¬åœ° GeoJSON ç­›é€‰ã€?- ä¸åŒ…å«ç™»å½•ã€æƒé™ã€æ•°æ®ç¼–è¾‘ã€ä¸“é¢˜å›¾ã€è·¯å¾„è§„åˆ’ã€é€šè§†ã€å‰–é¢åˆ†æã€?
-## 8. å¸¸è§é—®é¢˜
+## 7. ¤wª¾­­¨î
 
-### ä¾èµ–æ›´æ–°åé¡µé¢æ²¡æœ‰å˜åŒ?
+- ClientX npm ¥]ª©¥»¥H `^1.0.4` ?°ò?¡F`ViewShed3D`¡B`sunlightAnalysis`¡B`SlopeSetting` §¡°µ¯à¤O??¡Aª©¥»®tÉİ¥u¼v’à??¤ÀªR
+- MVT ??¥u¤ä«ù??¡A¤£°µ²¾°£¡]ClientX ¥¼´£¨Ñ©úÚÌ²¾°£ API¡^
+- ?ú}?¨Ï¥Î `@turf/turf` ¦b«È‹üºİ?ºâ¡AÓì¦Xºt¥Ü¡F¥Í??¹Ò»İ«ö?¥Ø§¤?¨tÉOºë«×­n¨D?¾ã
+- ¬d‰{¥¼±µ iServer ?ÕuªA‰U¡A¨Ï¥Î˜ò?¬B¨ú + ¥»¦a GeoJSON ??
+- ¤£¥]§tµn?¡B?­­¡B?Õu??¡B???¡B¸ô??¦E¡B³q‰y¡B­å­±¤ÀªR¡C
+
+## 8. ±`‹å??
+
+### ¨Ì?§ó·s¦Z‹ï­±?¦³‰Z¤Æ¡H
+
 ```bash
 rmdir /s /q node_modules\.vite
 npm run dev -- --force
 ```
 
-### æ„å»ºåéƒ¨ç½²å‡ºç?WASM / Worker 404
+### ÌÛ«Ø¦Z³¡¸p¥X? WASM / Worker 404
 
-ç¡®è®¤éƒ¨ç½²æ—¶ä¿ç•™äº† `dist/ClientX/`ï¼Œä¸” Vite `base` ä¸æ’ä»?`baseUrl` ä¸€è‡´ã€?
-### WebGL / WebGPU ä¸å¯ç”?
-å¯ç”¨æµè§ˆå™¨ç¡¬ä»¶åŠ é€Ÿï¼Œæˆ–æ¢ç”¨æ”¯æŒ?WebGL2 / WebGPU çš„æµè§ˆå™¨ã€?
+ÚÌ?³¡¸p?«O¯d¤F `dist/ClientX/`¡A¥B Vite `base` ÉO´¡¥ó `baseUrl` ¤@­P¡C
+
+### WebGL / WebGPU ¤£¥i¥Î
+
+ûD¥Î??¾¹µw¥ó¥[³t¡A©Î?¥Î¤ä«ù WebGL2 / WebGPU ªº??¾¹¡C
